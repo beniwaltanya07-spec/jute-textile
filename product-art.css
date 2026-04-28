@@ -1,0 +1,161 @@
+/* =====================================================
+   CSS ART STYLES FOR MAKEUP PRODUCT VISUALIZATIONS
+   ===================================================== */
+
+/* ── LIPSTICK / LIP CATEGORY ── */
+.lip-classic-1 {
+    background: linear-gradient(160deg, #f43f5e 0%, #fb7185 40%, #be123c 80%, #e11d48 100%);
+}
+
+.lip-gloss-1 {
+    background:
+        radial-gradient(circle at 30% 30%, rgba(255, 255, 255, .35) 0%, transparent 45%),
+        linear-gradient(135deg, #fca5a5 0%, #f87171 50%, #ef4444 100%);
+}
+
+.lip-nude-1 {
+    background: linear-gradient(160deg, #d4806a 0%, #e8a090 40%, #b0604a 80%, #c87060 100%);
+}
+
+.lip-berry-1 {
+    background:
+        radial-gradient(circle at 70% 30%, rgba(255, 255, 255, .2) 0%, transparent 40%),
+        linear-gradient(135deg, #9d174d 0%, #db2777 50%, #6d1035 100%);
+}
+
+/* ── EYESHADOW / EYE CATEGORY ── */
+.eye-palette-1 {
+    background:
+        linear-gradient(90deg,
+            #f9a8d4 0%, #f9a8d4 20%,
+            #c084fc 20%, #c084fc 40%,
+            #818cf8 40%, #818cf8 60%,
+            #fb923c 60%, #fb923c 80%,
+            #f87171 80%, #f87171 100%);
+}
+
+.eye-palette-2 {
+    background:
+        linear-gradient(90deg,
+            #fcd34d 0%, #fcd34d 25%,
+            #f9a8d4 25%, #f9a8d4 50%,
+            #a5b4fc 50%, #a5b4fc 75%,
+            #6ee7b7 75%, #6ee7b7 100%);
+}
+
+.eye-smoky-1 {
+    background:
+        radial-gradient(ellipse at 50% 60%, rgba(244, 114, 182, .3) 0%, transparent 50%),
+        linear-gradient(135deg, #1e1b4b 0%, #3730a3 40%, #4c1d95 70%, #1e1b4b 100%);
+}
+
+.eye-liner-1 {
+    background:
+        linear-gradient(180deg, #1a0a12 0%, #3d1a2e 50%, #000000 100%);
+}
+
+/* ── FACE CATEGORY ── */
+.face-foundation-1 {
+    background:
+        radial-gradient(circle at 40% 40%, rgba(255, 220, 200, .3) 0%, transparent 50%),
+        linear-gradient(135deg, #fcd5b0 0%, #f0b080 50%, #d4906a 100%);
+}
+
+.face-blush-1 {
+    background:
+        radial-gradient(circle at 50% 40%, rgba(255, 200, 220, .6) 0%, rgba(255, 150, 180, .3) 40%, transparent 70%),
+        radial-gradient(circle at 50% 50%, rgba(255, 180, 200, .4) 0%, transparent 60%),
+        linear-gradient(135deg, #fce7f3 0%, #f9a8d4 100%);
+}
+
+.face-highlighter-1 {
+    background:
+        radial-gradient(circle at 40% 35%, rgba(255, 255, 255, .7) 0%, rgba(255, 230, 180, .4) 30%, transparent 60%),
+        radial-gradient(circle at 60% 65%, rgba(255, 255, 200, .5) 0%, transparent 40%),
+        linear-gradient(135deg, #fef3c7 0%, #fcd34d 50%, #f59e0b 100%);
+}
+
+.face-concealer-1 {
+    background:
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, .06) 0px, rgba(255, 255, 255, .06) 3px, transparent 3px, transparent 12px),
+        linear-gradient(160deg, #fde8d0 0%, #f5c8a0 50%, #e0a878 100%);
+}
+
+.face-setting-1 {
+    background:
+        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, .4) 0%, rgba(255, 220, 240, .3) 30%, transparent 60%),
+        linear-gradient(135deg, #fff0f7 0%, #fce7f3 50%, #fad1e8 100%);
+}
+
+/* ── SKINCARE CATEGORY ── */
+.skin-serum-1 {
+    background:
+        radial-gradient(circle at 50% 30%, rgba(255, 255, 255, .35) 0%, transparent 40%),
+        linear-gradient(160deg, #e0f2fe 0%, #bae6fd 40%, #7dd3fc 80%, #38bdf8 100%);
+}
+
+.skin-moisturizer-1 {
+    background:
+        radial-gradient(circle at 35% 35%, rgba(255, 255, 255, .3) 0%, transparent 45%),
+        linear-gradient(135deg, #fce7f3 0%, #f9a8d4 40%, #db2777 80%, #9d174d 100%);
+}
+
+.skin-toner-1 {
+    background:
+        radial-gradient(circle at 60% 40%, rgba(255, 255, 255, .25) 0%, transparent 40%),
+        linear-gradient(135deg, #f0fdf4 0%, #bbf7d0 40%, #4ade80 100%);
+}
+
+.skin-mask-1 {
+    background:
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, .07) 0px, rgba(255, 255, 255, .07) 4px, transparent 4px, transparent 18px),
+        linear-gradient(135deg, #fdf4ff 0%, #e879f9 50%, #a21caf 100%);
+}
+
+/* ── BRUSHES / TOOLS CATEGORY ── */
+.brush-set-1 {
+    background:
+        repeating-linear-gradient(90deg,
+            #f9a8d4 0px, #f9a8d4 6px,
+            #c084fc 6px, #c084fc 12px,
+            #fb923c 12px, #fb923c 18px,
+            #6ee7b7 18px, #6ee7b7 24px,
+            #818cf8 24px, #818cf8 30px,
+            #f9a8d4 30px);
+}
+
+.brush-contour-1 {
+    background:
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, .1) 0px, rgba(255, 255, 255, .1) 2px, transparent 2px, transparent 10px),
+        linear-gradient(135deg, #d1d5db 0%, #9ca3af 50%, #6b7280 100%);
+}
+
+/* ── SETS / PALETTES / GIFT CATEGORY ── */
+.set-palette-1 {
+    background:
+        linear-gradient(135deg,
+            #f9a8d4 0%, #f9a8d4 33%,
+            #c084fc 33%, #c084fc 66%,
+            #fb7185 66%, #fb7185 100%);
+}
+
+.set-gift-1 {
+    background:
+        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, .2) 0%, transparent 40%),
+        repeating-conic-gradient(from 0deg at 50% 50%, rgba(255, 180, 220, .12) 0deg, transparent 15deg, rgba(255, 180, 220, .12) 30deg),
+        linear-gradient(135deg, #db2777 0%, #f9a8d4 50%, #9d174d 100%);
+}
+
+.set-starter-1 {
+    background:
+        radial-gradient(circle at 30% 30%, rgba(255, 255, 255, .2) 0%, transparent 35%),
+        radial-gradient(circle at 70% 70%, rgba(255, 255, 255, .15) 0%, transparent 35%),
+        linear-gradient(135deg, #fce7f3 0%, #f9a8d4 30%, #db2777 70%, #9d174d 100%);
+}
+
+.set-bridal-1 {
+    background:
+        radial-gradient(ellipse at 50% 30%, rgba(255, 255, 255, .3) 0%, transparent 50%),
+        repeating-linear-gradient(45deg, rgba(255, 215, 0, .06) 0px, rgba(255, 215, 0, .06) 2px, transparent 2px, transparent 10px),
+        linear-gradient(135deg, #fff1f2 0%, #fecdd3 30%, #fb7185 60%, #e11d48 100%);
+}

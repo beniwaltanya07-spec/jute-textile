@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="GlowUp Beauty – Premium makeup products including lipsticks, eyeshadows, foundations, skincare and more. Shop our huge variety of beauty products." />
+    <title>GlowUp Beauty – Premium Makeup Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ──────────── NAVIGATION ──────────── -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">💄</span>
+                <span>GlowUp Beauty</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#lips">Lips</a></li>
+                <li><a href="#eyes">Eyes</a></li>
+                <li><a href="#face">Face</a></li>
+                <li><a href="#skincare">Skincare</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn" id="searchBtn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ──────────── HERO ──────────── -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="jute-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-badge">✨ Cruelty–Free &amp; Dermatologist Tested</span>
+            <h1 class="hero-title">
+                Unleash Your<br />
+                <em>Inner Glow</em><br />
+                with GlowUp Beauty
+            </h1>
+            <p class="hero-subtitle">Discover our stunning collection of lipsticks, eyeshadows, foundations, skincare
+                &amp; more — because every face tells a story.</p>
+            <div class="hero-cta">
+                <a href="#lips" class="btn btn-primary">Shop Now 💄</a>
+                <a href="#about" class="btn btn-outline">Our Story</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><strong>800+</strong><span>Products</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat"><strong>200K+</strong><span>Happy Customers</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat"><strong>50+</strong><span>Shades Each</span></div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="carpet-showcase">
+                <div class="carpet carpet-1">
+                    <div class="carpet-inner"></div>
+                </div>
+                <div class="carpet carpet-2">
+                    <div class="carpet-inner"></div>
+                </div>
+                <div class="carpet carpet-3">
+                    <div class="carpet-inner"></div>
+                </div>
+                <div class="floating-tag tag-1">New Launch ✨</div>
+                <div class="floating-tag tag-2">Cruelty-Free 🌿</div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ──────────── SEARCH OVERLAY ──────────── -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search makeup products..." />
+            <button id="searchClose">✕</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+    </div>
+
+    <!-- ──────────── CATEGORIES ──────────── -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Browse By</span>
+                <h2>Our Collections</h2>
+                <p>Four beautiful worlds of beauty, each crafted with passion and precision</p>
+            </div>
+            <div class="cat-grid">
+                <a href="#lips" class="cat-card cat-carpet">
+                    <div class="cat-icon-wrap">
+                        <svg width="48" height="48" viewBox="0 0 100 100">
+                            <ellipse cx="50" cy="65" rx="28" ry="20" fill="none" stroke="currentColor"
+                                stroke-width="3" />
+                            <path d="M22 65 C22 45 35 30 50 25 C65 30 78 45 78 65" fill="none" stroke="currentColor"
+                                stroke-width="3" />
+                            <path d="M35 45 Q50 35 65 45" fill="none" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Lip Products</h3>
+                    <p>Lipsticks, glosses, liners &amp; balms in every shade imaginable</p>
+                    <span class="cat-count">120+ Shades</span>
+                </a>
+                <a href="#eyes" class="cat-card cat-bag">
+                    <div class="cat-icon-wrap">
+                        <svg width="48" height="48" viewBox="0 0 100 100">
+                            <ellipse cx="50" cy="50" rx="38" ry="22" fill="none" stroke="currentColor"
+                                stroke-width="3" />
+                            <circle cx="50" cy="50" r="12" fill="none" stroke="currentColor" stroke-width="2.5" />
+                            <circle cx="50" cy="50" r="5" fill="currentColor" opacity=".4" />
+                        </svg>
+                    </div>
+                    <h3>Eye Makeup</h3>
+                    <p>Eyeshadows, mascaras, liners &amp; palettes for mesmerizing eyes</p>
+                    <span class="cat-count">200+ Products</span>
+                </a>
+                <a href="#face" class="cat-card cat-acc">
+                    <div class="cat-icon-wrap">
+                        <svg width="48" height="48" viewBox="0 0 100 100">
+                            <circle cx="50" cy="45" r="28" fill="none" stroke="currentColor" stroke-width="3" />
+                            <path d="M30 72 Q50 85 70 72" fill="none" stroke="currentColor" stroke-width="2.5" />
+                            <circle cx="40" cy="42" r="5" fill="currentColor" opacity=".3" />
+                            <circle cx="60" cy="42" r="5" fill="currentColor" opacity=".3" />
+                        </svg>
+                    </div>
+                    <h3>Face &amp; Skin</h3>
+                    <p>Foundation, blush, highlighter, concealer &amp; more for flawless skin</p>
+                    <span class="cat-count">150+ Items</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ──────────── LIPS ──────────── -->
+    <section id="lips" class="products-section section-carpets">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pout Perfection</span>
+                <h2>Lip Products</h2>
+                <p>From bold reds to subtle nudes — find your perfect lip look</p>
+            </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="lipstick">Lipstick</button>
+                <button class="filter-btn" data-filter="gloss">Lip Gloss</button>
+                <button class="filter-btn" data-filter="liner">Lip Liner</button>
+                <button class="filter-btn" data-filter="balm">Lip Balm</button>
+                <button class="filter-btn" data-filter="liquid">Liquid Lip</button>
+            </div>
+            <div class="products-grid" id="carpetsGrid"><!-- Rendered by JS --></div>
+        </div>
+    </section>
+
+    <!-- ──────────── EYES ──────────── -->
+    <section id="eyes" class="products-section section-bags">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Eye Candy</span>
+                <h2>Eye Makeup</h2>
+                <p>Make every blink count with our stunning eye collection</p>
+            </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="eyeshadow">Eyeshadow</button>
+                <button class="filter-btn" data-filter="mascara">Mascara</button>
+                <button class="filter-btn" data-filter="eyeliner">Eyeliner</button>
+                <button class="filter-btn" data-filter="palette">Palettes</button>
+                <button class="filter-btn" data-filter="brow">Brows</button>
+            </div>
+            <div class="products-grid" id="bagsGrid"><!-- Rendered by JS --></div>
+        </div>
+    </section>
+
+    <!-- ──────────── FACE ──────────── -->
+    <section id="face" class="products-section section-acc">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Flawless Base</span>
+                <h2>Face &amp; Skincare</h2>
+                <p>Build your perfect canvas with our face and skincare essentials</p>
+            </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="foundation">Foundation</button>
+                <button class="filter-btn" data-filter="blush">Blush</button>
+                <button class="filter-btn" data-filter="highlighter">Highlighter</button>
+                <button class="filter-btn" data-filter="skincare">Skincare</button>
+                <button class="filter-btn" data-filter="sets">Gift Sets</button>
+            </div>
+            <div class="products-grid" id="accGrid"><!-- Rendered by JS --></div>
+        </div>
+    </section>
+
+    <!-- ──────────── BANNER ──────────── -->
+    <section class="mid-banner">
+        <div class="banner-content">
+            <h2>Beauty Without Compromise</h2>
+            <p>Every GlowUp product is cruelty-free, vegan-friendly, dermatologist-tested, and built with the finest
+                ingredients for every skin tone.</p>
+            <div class="banner-features">
+                <div class="banner-feat"><span>🌿</span><strong>Cruelty-Free</strong></div>
+                <div class="banner-feat"><span>🧪</span><strong>Dermatologist Tested</strong></div>
+                <div class="banner-feat"><span>💚</span><strong>Vegan Friendly</strong></div>
+                <div class="banner-feat"><span>�</span><strong>Ships Worldwide</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ──────────── TESTIMONIALS ──────────── -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Glow Stories</span>
+                <h2>What Our Beauties Say</h2>
+            </div>
+            <div class="testimonial-track" id="testimonialTrack">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The Rose Velvet lipstick is absolutely stunning! The colour payoff is incredible, it lasts all
+                        day, and the formula is so comfortable on the lips. Forever a GlowUp fan!"</p>
+                    <div class="reviewer">
+                        <div class="avatar" style="background:#db2777">P</div>
+                        <div><strong>Priya Verma</strong><span>Mumbai, India</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The 24-shade eyeshadow palette is a dream! The pigmentation is insane, blends like butter, and
+                        there's a shade for every mood. I've recommended it to all my friends."</p>
+                    <div class="reviewer">
+                        <div class="avatar" style="background:#7c3aed">S</div>
+                        <div><strong>Sofia Laurent</strong><span>Paris, France</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"I've tried so many foundations and this one is IT. Buildable coverage, doesn't oxidize, feels
+                        like skin all day long. I'll never go back to my old brand!"</p>
+                    <div class="reviewer">
+                        <div class="avatar" style="background:#be123c">A</div>
+                        <div><strong>Amara Williams</strong><span>New York, USA</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>"The strawberry lip gloss is my go-to every single morning. Smells amazing, gives a gorgeous
+                        shine, and doesn't feel sticky at all. Great value for the price too!"</p>
+                    <div class="reviewer">
+                        <div class="avatar" style="background:#9333ea">R</div>
+                        <div><strong>Riya Patel</strong><span>Delhi, India</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Ordered the bridal makeup set for my wedding and got so many compliments! The products lasted
+                        12+ hours. GlowUp made my big day truly special and beautiful."</p>
+                    <div class="reviewer">
+                        <div class="avatar" style="background:#e11d48">M</div>
+                        <div><strong>Maria Santos</strong><span>São Paulo, Brazil</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="t-nav-btn" id="tPrev">‹</button>
+                <div class="t-dots" id="tDots"></div>
+                <button class="t-nav-btn" id="tNext">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ──────────── ABOUT ──────────── -->
+    <section id="about" class="about-section">
+        <div class="container about-grid">
+            <div class="about-visual">
+                <div class="about-art">
+                    <div class="jute-weave-art"></div>
+                    <div class="about-badge-1">Est. 2018 💄</div>
+                    <div class="about-badge-2">Mumbai &amp; Paris</div>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-tag">Our Story</span>
+                <h2>Where Beauty Meets Passion</h2>
+                <p>Founded in 2018 by two makeup artists with a shared dream — to create a brand that celebrates every
+                    skin tone, every type, every face. GlowUp Beauty was born from late nights, hundreds of formula
+                    iterations, and an unwavering belief that beauty should be inclusive.</p>
+                <p>Today, we offer over 800 products across lips, eyes, face and skincare. Our labs in Mumbai and Paris
+                    combine cutting-edge cosmetic science with luxurious textures, so you always look — and feel — your
+                    absolute best.</p>
+                <div class="about-values">
+                    <div class="value-item">
+                        <div class="value-icon">�</div>
+                        <div>
+                            <strong>50+ Shades Per Product</strong>
+                            <p>Because every skin tone deserves the perfect match.</p>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">🧬</div>
+                        <div>
+                            <strong>Science-Backed Formulas</strong>
+                            <p>Dermatologist-tested, ophthalmologist-tested, long-wearing.</p>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">🌿</div>
+                        <div>
+                            <strong>Clean Beauty</strong>
+                            <p>Cruelty-free, vegan, and free from 50+ harmful ingredients.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ──────────── CONTACT ──────────── -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <span class="section-tag">Get In Touch</span>
+                <h2>We'd Love to Hear From You</h2>
+                <p>Questions about shades, bulk orders, or just need a beauty consultation? Our team is always happy to
+                    help you glow!</p>
+                <div class="contact-details">
+                    <div class="contact-item"><span>📍</span>
+                        <div><strong>Head Office</strong>
+                            <p>GlowUp Beauty HQ, Bandra West, Mumbai – 400 050, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item"><span>📞</span>
+                        <div><strong>Phone</strong>
+                            <p>+91 98200 56789</p>
+                        </div>
+                    </div>
+                    <div class="contact-item"><span>✉️</span>
+                        <div><strong>Email</strong>
+                            <p>hello@glowupbeauty.in</p>
+                        </div>
+                    </div>
+                    <div class="contact-item"><span>🕐</span>
+                        <div><strong>Hours</strong>
+                            <p>Mon – Sat: 10 AM – 7 PM IST</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <h3>Send Us a Message 💌</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" placeholder="e.g. Priya" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" placeholder="e.g. Verma" required />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="you@example.com" required />
+                </div>
+                <div class="form-group">
+                    <label for="interest">Interested In</label>
+                    <select id="interest">
+                        <option value="">Select a product category</option>
+                        <option>Lip Products</option>
+                        <option>Eye Makeup</option>
+                        <option>Face & Base</option>
+                        <option>Skincare</option>
+                        <option>Gift Sets</option>
+                        <option>Bulk / Wholesale Order</option>
+                        <option>General Inquiry</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Tell us about your beauty needs..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Send Message �</button>
+                <div class="form-success" id="formSuccess">
+                    ✅ Thank you! Our beauty experts will get back to you within 24 hours.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ──────────── FOOTER ──────────── -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">💄 GlowUp Beauty</div>
+                <p>Premium makeup and skincare products — celebrating every skin tone, every face, every story since
+                    2018.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook" class="social-link">f</a>
+                    <a href="#" aria-label="Instagram" class="social-link">in</a>
+                    <a href="#" aria-label="TikTok" class="social-link">tk</a>
+                    <a href="#" aria-label="YouTube" class="social-link">yt</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="#lips">Lip Products</a></li>
+                    <li><a href="#eyes">Eye Makeup</a></li>
+                    <li><a href="#face">Face & Base</a></li>
+                    <li><a href="#skincare">Skincare</a></li>
+                    <li><a href="#">Gift Sets</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#">Shade Finder</a></li>
+                    <li><a href="#">Clean Beauty</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns Policy</a></li>
+                    <li><a href="#">Shade Guide</a></li>
+                    <li><a href="#">Skin Type Quiz</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 GlowUp Beauty. All rights reserved. | Made with � in Mumbai, India</p>
+        </div>
+    </footer>
+
+    <!-- ──────────── CART SIDEBAR ──────────── -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Bag �</h3>
+            <button id="cartClose">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">Your bag is empty.<br />Start exploring our beauty collections!</div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none">
+            <div class="cart-total">Total: <strong id="cartTotal">₹0</strong></div>
+            <button class="btn btn-primary btn-full">Proceed to Checkout ✨</button>
+        </div>
+    </div>
+
+    <!-- ──────────── BACK TO TOP ──────────── -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
